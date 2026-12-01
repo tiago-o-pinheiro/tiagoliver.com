@@ -25,13 +25,13 @@ export const resumeEs: Models.Resume = {
       location: 'Barcelona, España',
       context: 'eCommerce y preventa de comida para aerolíneas',
       start: '2023-03',
-      end: null,
+      end: '2026-12',
       highlights: [
-        'Desarrollo las webs donde los pasajeros compran antes y durante el vuelo, con React y TypeScript a partir de Figma.',
-        'Integro APIs REST y gestiono estado, formularios, rutas, diseño adaptable, traducciones y accesibilidad (WCAG).',
+        'Desarrollé las webs donde los pasajeros compran antes y durante el vuelo, con React y TypeScript a partir de Figma.',
+        'Integré APIs REST y gestioné estado, formularios, rutas, diseño adaptable, traducciones y accesibilidad (WCAG).',
         'Lideré la migración a Tailwind CSS: estudio de viabilidad, librería de componentes y panel de administración.',
         'Migré componentes de JavaScript a TypeScript y añadí tests unitarios a componentes, hooks y widgets compartidos.',
-        'Corrijo bugs de producción, reviso merge requests y desarrollo endpoints del backoffice con Fastify y Prisma.',
+        'Corregí bugs de producción, revisé merge requests y desarrollé endpoints del backoffice con Fastify y Prisma.',
       ],
       technologies: [
         'React',
