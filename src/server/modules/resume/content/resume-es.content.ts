@@ -28,14 +28,15 @@ export const resumeEs: Models.Resume = {
       end: null,
       highlights: [
         'Desarrollo las webs donde los pasajeros compran antes y durante el vuelo, con React y TypeScript a partir de Figma.',
+        'Integro APIs REST y gestiono estado, formularios, rutas, diseño adaptable, traducciones y accesibilidad (WCAG).',
         'Lideré la migración a Tailwind CSS: estudio de viabilidad, librería de componentes y panel de administración.',
         'Migré componentes de JavaScript a TypeScript y añadí tests unitarios a componentes, hooks y widgets compartidos.',
-        'Corrijo bugs de producción en el pago, el catálogo y los pedidos, y reviso merge requests del equipo.',
-        'Desarrollé endpoints del backoffice con Fastify y Prisma e hice una auditoría de accesibilidad WCAG 2.2.',
+        'Corrijo bugs de producción, reviso merge requests y desarrollo endpoints del backoffice con Fastify y Prisma.',
       ],
       technologies: [
         'React',
         'TypeScript',
+        'React Router',
         'Tailwind CSS',
         'styled-components',
         'SCSS',
