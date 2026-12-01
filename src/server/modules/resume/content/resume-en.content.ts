@@ -140,7 +140,7 @@ export const resumeEn: Models.Resume = {
     {
       id: 'tides',
       name: 'Tides',
-      category: 'Android app · Closed source',
+      category: 'Android app · Open source',
       status: 'Closed in December 2026',
       tagline: 'A journal app I designed and built myself',
       summary:
@@ -149,10 +149,13 @@ export const resumeEn: Models.Resume = {
         'Monorepo with an Expo app for iOS and Android, a Fastify API with Prisma and PostgreSQL, and a Next.js website.',
         'Daily readings with OpenAI, checked by a second model, with the cost of every call tracked.',
         'Sign in with Apple and Google, RevenueCat subscriptions, opt-in notifications and Android widgets.',
-        'Closed in December 2026: people signed up, but few came back.',
+        'Closed in December 2026: people signed up, but few came back. The code and what I learned are now public.',
       ],
       technologies: ['React Native', 'Expo', 'TypeScript', 'Fastify', 'PostgreSQL', 'OpenAI'],
-      link: { label: 'tidesjournal.app', href: 'https://tidesjournal.app' },
+      link: {
+        label: 'github.com/tiago-o-pinheiro/tides',
+        href: 'https://github.com/tiago-o-pinheiro/tides',
+      },
     },
     {
       id: 'agents-workflow',

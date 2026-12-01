@@ -140,7 +140,7 @@ export const resumeEs: Models.Resume = {
     {
       id: 'tides',
       name: 'Tides',
-      category: 'Aplicación para Android · Código cerrado',
+      category: 'Aplicación para Android · Código abierto',
       status: 'Cerrada en diciembre de 2026',
       tagline: 'Un diario que diseñé y desarrollé por mi cuenta',
       summary:
@@ -149,10 +149,13 @@ export const resumeEs: Models.Resume = {
         'Monorepo con una app de Expo para iOS y Android, una API en Fastify con Prisma y PostgreSQL, y una web en Next.js.',
         'Lecturas diarias con OpenAI, revisadas por un segundo modelo y con el coste de cada llamada controlado.',
         'Inicio de sesión con Apple y Google, suscripciones con RevenueCat, notificaciones opcionales y widgets para Android.',
-        'La cerré en diciembre de 2026: la gente se registraba, pero pocos volvían.',
+        'La cerré en diciembre de 2026: la gente se registraba, pero pocos volvían. El código y lo que aprendí ya son públicos.',
       ],
       technologies: ['React Native', 'Expo', 'TypeScript', 'Fastify', 'PostgreSQL', 'OpenAI'],
-      link: { label: 'tidesjournal.app', href: 'https://tidesjournal.app' },
+      link: {
+        label: 'github.com/tiago-o-pinheiro/tides',
+        href: 'https://github.com/tiago-o-pinheiro/tides',
+      },
     },
     {
       id: 'agents-workflow',
