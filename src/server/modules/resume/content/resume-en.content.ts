@@ -27,11 +27,11 @@ export const resumeEn: Models.Resume = {
       start: '2023-03',
       end: null,
       highlights: [
-        'Build the passenger store of a multi-airline eCommerce in React and TypeScript, from Figma designs.',
+        'Build the web shops where passengers buy before and during the flight, in React and TypeScript from Figma designs.',
         'Led the move to Tailwind CSS, from the feasibility spike to migrating the component library and admin panel.',
-        'Migrated 8 store modules (catalogue, basket, orders, payments…) to the team’s clean architecture, with tests.',
         'Migrated components from JavaScript to TypeScript and added unit tests to shared components, hooks and widgets.',
-        'Closed 175 bugs, built Fastify and Prisma endpoints, ran a WCAG 2.2 audit and reviewed 68 merge requests.',
+        'Fix production bugs in checkout, the catalogue and orders, and review merge requests from the team.',
+        'Built back-office endpoints with Fastify and Prisma, and ran a WCAG 2.2 accessibility audit.',
       ],
       technologies: [
         'React',
