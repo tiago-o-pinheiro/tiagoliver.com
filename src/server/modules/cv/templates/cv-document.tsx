@@ -83,6 +83,7 @@ const styles = StyleSheet.create({
   },
   entryTitle: { fontSize: PRINT_TYPE.title, fontWeight: 600 },
   entryDate: { fontFamily: PRINT_FONT.mono, fontSize: PRINT_TYPE.meta, color: PRINT_COLOR.muted },
+  stack: { fontFamily: PRINT_FONT.mono, fontSize: PRINT_TYPE.meta, color: PRINT_COLOR.muted },
   entryContext: { color: PRINT_COLOR.muted },
   company: { color: PRINT_COLOR.accent, fontWeight: 500 },
   bullets: { gap: PRINT_SPACE.item },
@@ -242,6 +243,7 @@ export const CvDocument = ({ resume, locale, t }: CvDocumentProps) => {
                 </Text>
               </View>
               <Text>{project.summary}</Text>
+              <Text style={styles.stack}>{project.technologies.join(', ')}</Text>
             </View>
           ))}
         </Section>
