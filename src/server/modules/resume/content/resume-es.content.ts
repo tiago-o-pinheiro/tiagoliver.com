@@ -141,10 +141,10 @@ export const resumeEs: Models.Resume = {
       id: 'tides',
       name: 'Tides',
       category: 'Aplicación para Android · Código abierto',
-      status: 'Cerrada en diciembre de 2026',
+      status: 'Código abierto en GitHub',
       tagline: 'Un diario que diseñé y desarrollé por mi cuenta',
       summary:
-        'Diario en el que la IA relacionaba cada entrada con días anteriores. Lo diseñé, desarrollé y publiqué en Google Play.',
+        'Diario en el que la IA relacionaba cada entrada con días anteriores. Estuvo en Google Play hasta diciembre de 2026.',
       highlights: [
         'Monorepo con una app de Expo para iOS y Android, una API en Fastify con Prisma y PostgreSQL, y una web en Next.js.',
         'Lecturas diarias con OpenAI, revisadas por un segundo modelo y con el coste de cada llamada controlado.',

@@ -141,10 +141,10 @@ export const resumeEn: Models.Resume = {
       id: 'tides',
       name: 'Tides',
       category: 'Android app · Open source',
-      status: 'Closed in December 2026',
+      status: 'Open source on GitHub',
       tagline: 'A journal app I designed and built myself',
       summary:
-        'A journal where AI linked each entry to earlier days. I designed, built and published it on Google Play.',
+        'A journal where AI linked each entry to earlier days. It was on Google Play until December 2026.',
       highlights: [
         'Monorepo with an Expo app for iOS and Android, a Fastify API with Prisma and PostgreSQL, and a Next.js website.',
         'Daily readings with OpenAI, checked by a second model, with the cost of every call tracked.',
